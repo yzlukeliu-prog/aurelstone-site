@@ -193,12 +193,10 @@ form.card{padding:24px}
 }
 </style>
 <style>
-/* Live chat widget (hosted on Vercel) and the mobile Call/Register bar both sit above
-   the "Powered by Netlify" badge (fixed bottom-right, ~63px tall, cannot be hidden on the free plan) */
-[data-aurelstone-chat]{bottom:76px !important;transition:bottom .35s}
+/* Live chat widget (hosted on Vercel): lift it above the mobile Call/Register bar when that bar is showing */
+[data-aurelstone-chat]{transition:bottom .35s}
 @media (max-width:960px){
-.mcta{bottom:72px}
-body:has(.mcta.show) [data-aurelstone-chat]{bottom:136px !important}
+body:has(.mcta.show) [data-aurelstone-chat]{bottom:80px !important}
 }
 </style>
 </head>
@@ -412,7 +410,7 @@ body:has(.mcta.show) [data-aurelstone-chat]{bottom:136px !important}
 <span class="addr" style="margin-top:14px;font-size:15px;color:var(--ink-2)"><!-- ADDRESS: replace this line with the showroom address once confirmed -->Showroom address announced soon. Call Joe to arrange a visit.</span>
 </div>
 </div>
-<form class="card rv d1" id="regform" name="register" method="POST" data-netlify="true" netlify-honeypot="company"><input type="hidden" name="form-name" value="register"><p style="display:none"><label>Company<input name="company"></label></p>
+<form class="card rv d1" id="regform" name="register" method="POST" action="https://formsubmit.co/yzlukeliu@gmail.com"><input type="hidden" name="_subject" value="New register-interest enquiry from aurelstone.com.au"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><p style="display:none"><label>Company<input name="_honey" tabindex="-1" autocomplete="off"></label></p>
 <div class="row2">
 <label>Name<input name="name" autocomplete="name" required></label>
 <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
@@ -465,8 +463,9 @@ rf.addEventListener('submit',async e=>{
   if(!err){err=document.createElement('p');err.className='form-err';err.setAttribute('role','alert');err.style.cssText='display:none;color:#a33;font-size:14px;margin-top:10px';ok.after(err);}
   err.style.display='none';ok.style.display='none';btn.disabled=true;
   try{
-    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(rf)).toString()});
-    if(!r.ok)throw new Error(r.status);
+    const r=await fetch('https://formsubmit.co/ajax/yzlukeliu@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(rf)});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||String(j.success)!=='true')throw new Error(r.status);
     ok.style.display='block';rf.reset();
   }catch(_){
     err.textContent='Sorry, that didn’t send. Please call Joe on 0405 527 839.';err.style.display='block';

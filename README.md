@@ -3,13 +3,13 @@
 Source for https://aurelstone.com.au, a single static page (`index.html`) plus `images/`.
 
 ## How publishing works
-Netlify (site `aurelstone-site`) is linked to this repository. Any commit to the `main` branch is published to aurelstone.com.au automatically within a minute or two.
+Cloudflare Pages is linked to this repository. Any commit to the `main` branch is published to aurelstone.com.au automatically within a minute or two.
 
 ## Editing
 - Text and layout: `index.html`. Edit it on GitHub (pencil icon) or locally, then commit to `main`.
 - Photos: `images/`. Product photos are renders and must keep their "Render" label.
 - Live chat: loaded from `https://aurelstone.vercel.app/chat.js` (Grok-built, hosted separately on Vercel). Do not remove that script tag.
-- Register form: Netlify Forms (`data-netlify="true"`, form name `register`). Submissions email the owner.
+- Register form: posts to FormSubmit (formsubmit.co), which emails each enquiry to the owner Gmail.
 - Showroom address: placeholders are marked `<!-- ADDRESS -->` in `index.html`.
 
 ## Copy rules
