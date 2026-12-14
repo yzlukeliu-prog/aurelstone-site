@@ -13,4 +13,4 @@ Cloudflare Pages is linked to this repository. Any commit to the `main` branch i
 - Showroom address: placeholders are marked `<!-- ADDRESS -->` in `index.html`.
 
 ## Copy rules
-No prices, certifications, ratings or "Australian made". No showroom address until confirmed. WPC decking and fencing: 20-year warranty. SPC: no warranty years. Fencing is DIY. Free delivery during launch (delivery, not product). Contact Joe 0405 527 839.
+No prices, certifications, ratings or "Australian made". No showroom address until confirmed. WPC decking and fencing: 20-year warranty. SPC: no warranty years. Fencing is DIY. Free delivery during launch (delivery, not product). Contact Luke 0431 873 900 or Joe 0405 527 839.
