@@ -1,0 +1,34 @@
+# Backend for https://aurelstone.com.au/upload (customer drawings).
+# Not deployed by Cloudflare Pages. After changing it run, in this folder:
+#   npx wrangler@4 deploy
+name = "aurelstone-uploads"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+
+routes = [
+  { pattern = "aurelstone.com.au/api/upload/*", zone_name = "aurelstone.com.au" },
+  { pattern = "www.aurelstone.com.au/api/upload/*", zone_name = "aurelstone.com.au" },
+]
+
+[triggers]
+crons = ["17 * * * *"] # retry failed notifications, tidy abandoned uploads, delete expired files
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "aurelstone-uploads"
+
+[[send_email]]
+name = "MAIL"
+destination_address = "yzlukeliu@gmail.com"
+
+[vars]
+SITE = "https://aurelstone.com.au"
+ORIGINS = "https://aurelstone.com.au,https://www.aurelstone.com.au"
+MAIL_FROM = "uploads@aurelstone.com.au"
+MAIL_TO = "yzlukeliu@gmail.com"       # where notifications are delivered (must be verified in Email Routing)
+MAIL_SHOW_TO = "luke@aurelstone.com.au" # shown as "To", so Gmail replies from this address
+
+[observability]
+enabled = true

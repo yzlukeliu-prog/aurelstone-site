@@ -47,6 +47,8 @@ p{margin:0}
 .nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0;font-size:15px}
 .nav ul a{text-decoration:none;opacity:.85}
 .nav ul a:hover{opacity:1}
+.nav ul a,.nav .btn{white-space:nowrap}
+@media (max-width:1180px){.nav ul{gap:18px;font-size:14px}.nav .logo span{display:none}}
 .nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 .nav:not(.solid) .btn{background:#fff;color:var(--ink)}
 /* hero */
@@ -300,6 +302,7 @@ body:has(.mcta.show) [data-aurelstone-chat]{bottom:80px !important}
 <li><a href="#products">Products</a></li>
 <li><a href="#ways">DIY or installed</a></li>
 <li><a href="#trade">Builders &amp; trades</a></li>
+<li><a href="/upload">Send plans</a></li>
 <li><a href="#register">Contact</a></li>
 </ul>
 </nav>
@@ -452,6 +455,7 @@ body:has(.mcta.show) [data-aurelstone-chat]{bottom:80px !important}
 <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Installed by us, for new homes and renovations.</li>
 <li><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Kitchens, wardrobes, vanities and living spaces.</li>
 </ul>
+<a href="/upload" class="btn btn-line" style="margin-top:26px">Send us your plans</a>
 </div>
 </div>
 </div>
@@ -463,7 +467,7 @@ body:has(.mcta.show) [data-aurelstone-chat]{bottom:80px !important}
 <div class="eyebrow">Builders &amp; trades</div>
 <h2 style="margin-top:16px">Big jobs and small orders both welcome.</h2>
 <p style="color:var(--ink-2);margin:18px 0 28px;max-width:460px">One supplier for the outdoor, flooring, wall and joinery packages on your project. Delivered to site, with samples sent to you once stock arrives.</p>
-<a href="#register" class="btn btn-dark">Talk to Aurelstone about a project</a>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="#register" class="btn btn-dark">Talk to Aurelstone about a project</a><a href="/upload" class="btn btn-line">Upload plans</a></div>
 </div>
 <div class="list rv d1">
 <div><h4>Delivered to site</h4><p>Free during our launch period.</p></div>
@@ -529,6 +533,7 @@ body:has(.mcta.show) [data-aurelstone-chat]{bottom:80px !important}
 <label>Tell us about the project (optional)<textarea name="notes"></textarea></label>
 <button class="btn btn-dark" type="submit" style="justify-content:center">Register interest</button>
 <div class="ok" role="status">Thanks, we'll be in touch when stock lands.</div>
+<p class="form-note" style="font-size:14px">Have drawings or plans? <a href="/upload">Upload them here</a>.</p>
 <p class="form-note">We only use your details to contact you about this enquiry.</p>
 </form>
 </div>
@@ -546,7 +551,7 @@ body:has(.mcta.show) [data-aurelstone-chat]{bottom:80px !important}
 </nav>
 </div>
 <div><h5>Products</h5><p><a href="#products">WPC decking</a><br><a href="#products">WPC fencing</a><br><a href="#products">SPC floors &amp; walls</a><br><a href="#products">Doors &amp; joinery</a></p></div>
-<div><h5>Work with us</h5><p><a href="#ways">DIY or installed</a><br><a href="#trade">Builders &amp; trades</a><br><a href="#register">Reserve samples</a></p></div>
+<div><h5>Work with us</h5><p><a href="#ways">DIY or installed</a><br><a href="#trade">Builders &amp; trades</a><br><a href="#register">Reserve samples</a><br><a href="/upload">Upload your plans</a></p></div>
 <div class="foot-contact"><h5>Contact</h5>
 <address><a href="https://www.google.com/maps/search/?api=1&amp;query=1%2F31%20Fordson%20Rd%2C%20Campbellfield%20VIC%203061%2C%20Australia" target="_blank" rel="noopener noreferrer" aria-label="Directions to 1 / 31 Fordson Rd, Campbellfield VIC 3061">1 / 31 Fordson Rd<br>Campbellfield VIC 3061 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a></address>
 <p class="foot-date">Opening <time datetime="2027-01">January 2027</time></p>

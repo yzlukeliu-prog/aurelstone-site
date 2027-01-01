@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload Your Plans | Aurelstone, Melbourne</title>
+<meta name="description" content="Send your drawings and plans to Aurelstone for joinery, decking, fencing, flooring, wall panels and doors in Melbourne. Large files and several files at once are fine.">
+<link rel="canonical" href="https://aurelstone.com.au/upload">
+<link rel="icon" type="image/jpeg" href="/aurelstone-logo.jpg">
+<link rel="apple-touch-icon" href="/aurelstone-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+/* Colours, type and controls match index.html */
+:root{
+--cream:#F4EFE8; --paper:#FBF8F4; --ink:#1F1B17; --ink-2:#4A433C; --muted:#6E655B;
+--oak:#B08A5E; --line:rgba(31,27,23,.12); --bad:#A33A2C;
+--serif:"Space Grotesk", system-ui, sans-serif; --sans:"DM Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.08}
+h2{font-size:28px;line-height:1.2}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:var(--serif);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;font:400 15px var(--serif);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:#000}
+.btn-dark:disabled{opacity:.55;cursor:default}
+.btn-line{border-color:var(--ink);background:none;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:96px}
+.logo{display:inline-flex;align-items:center;gap:13px;text-decoration:none;font:500 18px var(--serif);letter-spacing:.15em;text-transform:uppercase}
+.logo img{width:70px;height:70px;border-radius:50%;display:block}
+main .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start;padding-top:56px;padding-bottom:110px}
+.intro p{color:var(--ink-2);margin-top:18px;max-width:440px}
+.intro dl{margin:32px 0 0;display:grid;gap:16px;font-size:15px;max-width:440px}
+.intro dt{font-weight:500}
+.intro dd{margin:2px 0 0;color:var(--ink-2)}
+.card{background:var(--paper);border-radius:10px;padding:36px;display:grid;gap:18px;box-shadow:0 30px 60px -30px rgba(60,40,20,.2);min-width:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:13px;color:var(--ink-2)}
+input,textarea{font:400 16px var(--sans);color:var(--ink);background:#fff;border:1px solid #948A7E;border-radius:6px;min-height:46px;padding:10px 14px;width:100%}
+textarea{min-height:90px;resize:vertical}
+input:focus,textarea:focus,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--oak);outline-offset:2px}
+.drop{border:1.5px dashed #948A7E;border-radius:8px;background:#fff;padding:26px 20px;text-align:center;display:grid;gap:12px;justify-items:center;font-size:14px;color:var(--ink-2)}
+.drop.over{border-color:var(--ink);background:#F7F1E8}
+.drop .btn{min-height:44px}
+.files{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.files li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 8px 8px 14px;font-size:14px;position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;min-height:46px}
+.files .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.files .s{color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.files .x{border:0;background:none;width:36px;height:36px;border-radius:50%;cursor:pointer;color:var(--ink-2);font-size:20px;line-height:1}
+.files .x:hover{background:var(--cream)}
+.files .bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--oak);transition:width .2s}
+.err{color:var(--bad);font-size:14px}
+.note{font-size:13px;color:var(--muted)}
+.hp{position:absolute;left:-9999px}
+footer{background:#191e1e;color:#c9cbc4;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media (max-width:960px){
+.wrap{padding:0 20px}
+main .wrap{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:24px;padding-bottom:72px}
+.card{padding:24px}
+}
+@media (max-width:520px){.row2{grid-template-columns:1fr}.logo span{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="/" class="logo" aria-label="Aurelstone home"><img src="/aurelstone-logo.jpg" width="70" height="70" alt=""><span>Aurelstone</span></a>
+<a href="/" class="btn btn-line">Back to home</a>
+</div></header>
+<main><div class="wrap">
+<div class="intro">
+<div class="eyebrow">Upload your plans</div>
+<h1 style="margin-top:16px">Send us your drawings.</h1>
+<p>Share your floor plans, joinery drawings or site photos. We’ll look through them and reply to you by email.</p>
+<dl>
+<div><dt>Large files are fine</dt><dd>Up to 20 files, 500 MB in total.</dd></div>
+<div><dt>Common formats</dt><dd>PDF, DWG, DXF, SketchUp, Revit, STEP, photos, Office files and ZIP.</dd></div>
+<div><dt>Kept private</dt><dd>Your files aren’t public. We only use them for your enquiry, and uploads are deleted from our website storage after 90 days.</dd></div>
+<div><dt>Prefer to talk?</dt><dd>Call Luke on <a href="tel:0431873900">0431 873 900</a>.</dd></div>
+</dl>
+</div>
+<form class="card" id="form" novalidate>
+<noscript><p class="err">Uploading needs JavaScript. Please email your files to luke@aurelstone.com.au.</p></noscript>
+<div class="row2">
+<label>Name<input name="name" autocomplete="name" maxlength="100" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+</div>
+<label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+<label class="hp" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+<div class="drop" id="drop">
+<span>Drag your files here, or</span>
+<button type="button" class="btn btn-line" id="pick">Choose files</button>
+<input type="file" id="file" multiple hidden>
+</div>
+<ul class="files" id="list" aria-label="Files to send" hidden></ul>
+<label>Tell us about the project (optional)<textarea name="notes" maxlength="4000"></textarea></label>
+<p class="err" id="err" role="alert" hidden></p>
+<button class="btn btn-dark" type="submit" id="send">Send drawings</button>
+<p class="note" id="status" role="status">We only use your details to contact you about this enquiry.</p>
+</form>
+<div class="card" id="done" tabindex="-1" hidden>
+<h2>Thanks, we have your drawings.</h2>
+<p id="doneText"></p>
+<p class="note" id="ref"></p>
+<div><a href="/upload" class="btn btn-line">Send more files</a></div>
+</div>
+</div></main>
+<footer><div class="wrap"><span>© Aurelstone · <a href="https://www.google.com/maps/search/?api=1&amp;query=1%2F31%20Fordson%20Rd%2C%20Campbellfield%20VIC%203061%2C%20Australia" target="_blank" rel="noopener noreferrer">1 / 31 Fordson Rd, Campbellfield VIC 3061</a></span><a href="mailto:admin@aurelstone.com.au">admin@aurelstone.com.au</a></div></footer>
+<script>
+(()=>{
+// Backend: upload-worker/ in this repository. Keep the limits and file types in step with upload-worker/src/index.js.
+const API='/api/upload/',MB=1048576,MAX_FILES=20,MAX_TOTAL=500*MB;
+const TYPES=new Set(('pdf dwg dxf dwf dwt dgn skp layout rvt rfa rte ifc 3dm 3ds max step stp iges igs stl obj fbx pln vwx '+
+ 'jpg jpeg png webp gif heic heif tif tiff bmp svg ai eps psd indd cdr zip rar 7z doc docx xls xlsx csv ppt pptx txt rtf').split(' '));
+const $=id=>document.getElementById(id),form=$('form'),list=$('list'),err=$('err'),send=$('send'),status=$('status'),drop=$('drop'),input=$('file');
+const FALLBACK=' You can also email us at luke@aurelstone.com.au or call Luke on 0431 873 900.';
+let items=[],busy=false,session=null;
+const size=n=>n>=MB?(n/MB).toFixed(1)+' MB':Math.max(1,Math.round(n/1024))+' KB';
+const total=()=>items.reduce((a,i)=>a+i.file.size,0);
+const fail=t=>{err.textContent=t;err.hidden=!t;};
+
+function add(files){
+  if(busy)return;
+  const no=[];
+  for(const file of files){
+    if(items.some(i=>i.file.name===file.name&&i.file.size===file.size&&i.file.lastModified===file.lastModified))continue;
+    if(!TYPES.has(file.name.split('.').pop().toLowerCase()))no.push(file.name+' isn’t a file type we can take. Try putting it in a ZIP.');
+    else if(!file.size)no.push(file.name+' is empty.');
+    else if(items.length>=MAX_FILES){no.push('You can send up to '+MAX_FILES+' files at once. Put them in a ZIP to send more.');break;}
+    else if(total()+file.size>MAX_TOTAL)no.push(file.name+' would take you over 500 MB in total. Send it separately, or share a link in the notes.');
+    else{items.push({file,parts:[],sent:0,done:false});session=null;}
+  }
+  fail(no.join(' '));draw();
+}
+function draw(){
+  list.replaceChildren(...items.map(i=>{
+    const li=document.createElement('li'),n=document.createElement('span'),x=document.createElement('button');
+    n.className='n';n.textContent=n.title=i.file.name;
+    i.s=document.createElement('span');i.s.className='s';
+    i.bar=document.createElement('span');i.bar.className='bar';
+    x.type='button';x.className='x';x.textContent='×';x.setAttribute('aria-label','Remove '+i.file.name);x.hidden=busy;
+    x.onclick=()=>{items=items.filter(o=>o!==i);session=null;fail('');draw();$('pick').focus();};
+    li.append(n,i.s,x,i.bar);paint(i);return li;
+  }));
+  list.hidden=!items.length;$('pick').textContent=items.length?'Add more files':'Choose files';
+}
+function paint(i){
+  const pc=Math.min(100,Math.floor(i.sent/i.file.size*100));
+  i.s.textContent=!busy?size(i.file.size):i.done?'Sent':pc+'%';
+  i.bar.style.width=(busy||i.done?pc:0)+'%';
+}
+function progress(){
+  const sent=items.reduce((a,i)=>a+Math.min(i.sent,i.file.size),0);
+  status.textContent='Sending '+size(sent)+' of '+size(total())+'. Please keep this page open.';
+}
+$('pick').onclick=()=>input.click();
+input.onchange=()=>{add([...input.files]);input.value='';};
+addEventListener('dragover',e=>{e.preventDefault();if(!busy)drop.classList.add('over');});
+addEventListener('dragleave',e=>{if(!e.relatedTarget)drop.classList.remove('over');});
+addEventListener('drop',e=>{e.preventDefault();drop.classList.remove('over');add([...e.dataTransfer.files]);});
+addEventListener('beforeunload',e=>{if(busy)e.preventDefault();});
+
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const fatal=(code)=>Object.assign(new Error(code),{fatal:true,code});
+// Drops and server hiccups are retried for about a minute; a refusal (4xx) is final.
+async function retry(fn){
+  for(let n=0;;n++){
+    try{return await fn();}catch(e){
+      if(e.fatal||n>=6)throw e;
+      await wait(Math.min(1000*2**n,15000));
+    }
+  }
+}
+const post=(path,data)=>retry(async()=>{
+  const r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  const j=await r.json().catch(()=>null);
+  if(!r.ok&&(r.status<500||r.status===507))throw fatal(j&&j.error||String(r.status));
+  if(!r.ok||!j)throw new Error(r.status);
+  return j;
+});
+function putPart(url,blob,onProgress){
+  return new Promise((ok,no)=>{
+    const x=new XMLHttpRequest();let idle;
+    const alive=()=>{clearTimeout(idle);idle=setTimeout(()=>x.abort(),60000);};
+    x.open('PUT',url);
+    x.upload.onprogress=e=>{alive();onProgress(e.loaded);};
+    x.onloadend=()=>{
+      clearTimeout(idle);
+      if(x.status===200){try{return ok(JSON.parse(x.responseText));}catch(_){}}
+      onProgress(0);
+      no(x.status>=400&&x.status<500&&x.status!==429&&x.status!==408?fatal('part'):new Error('network'));
+    };
+    alive();x.send(blob);
+  });
+}
+async function sendAll(){
+  const jobs=[];
+  items.forEach((i,f)=>{
+    if(i.done)return;
+    const count=Math.ceil(i.file.size/session.partSize);
+    i.live={};
+    for(let p=1;p<=count;p++)if(!i.parts[p-1])jobs.push({i,f,p,count});
+    if(i.parts.filter(Boolean).length===count)jobs.push({i,f,p:0,count});
+  });
+  const recount=i=>{
+    i.sent=i.parts.reduce((a,_,k)=>a+(i.parts[k]?Math.min(session.partSize,i.file.size-k*session.partSize):0),0)+Object.values(i.live).reduce((a,b)=>a+b,0);
+    paint(i);progress();
+  };
+  let stop=null;
+  const worker=async()=>{
+    while(jobs.length&&!stop){
+      const {i,f,p,count}=jobs.shift();
+      try{
+        if(p){
+          const blob=i.file.slice((p-1)*session.partSize,p*session.partSize);
+          const url=API+'part?id='+session.id+'&t='+session.token+'&f='+f+'&p='+p;
+          const r=await retry(()=>{if(stop)throw stop;return putPart(url,blob,n=>{i.live[p]=n;recount(i);});});
+          delete i.live[p];i.parts[p-1]=r;recount(i);
+        }
+        if(i.parts.filter(Boolean).length===count&&!i.closing&&!i.done){
+          i.closing=true;
+          try{await post('complete',{id:session.id,token:session.token,f,parts:i.parts});i.done=true;i.sent=i.file.size;paint(i);}
+          finally{i.closing=false;}
+        }
+      }catch(e){if(!stop||e.fatal)stop=e;}
+    }
+  };
+  await Promise.all([worker(),worker(),worker()]);
+  if(stop)throw stop;
+}
+const REASONS={
+  busy:'We’ve had a lot of uploads from your connection today, so we can’t take more right now.',
+  full:'We can’t take uploads right now.',
+  email:'Please check your email address.',name:'Please add your name.',
+  type:'One of the files isn’t a type we can take. Try putting it in a ZIP.',
+};
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(busy)return;
+  fail('');
+  for(const el of [form.elements.name,form.elements.email])el.removeAttribute('aria-invalid');
+  const bad=!form.elements.name.value.trim()?form.elements.name:!form.elements.email.checkValidity()?form.elements.email:null;
+  if(bad){bad.setAttribute('aria-invalid','true');fail(bad.name==='name'?REASONS.name:'Please add a valid email address so we can reply.');bad.focus();return;}
+  if(!items.length){fail('Please choose at least one file.');$('pick').focus();return;}
+  const details={};for(const k of ['name','email','phone','notes','company'])details[k]=form.elements[k].value;
+  const key=JSON.stringify(details);
+  busy=true;send.disabled=true;send.textContent='Sending…';$('pick').disabled=true;
+  for(const el of form.querySelectorAll('label input,textarea'))el.readOnly=true;
+  let lock;try{lock=await navigator.wakeLock.request('screen');}catch(_){}
+  let finished=false;
+  try{
+    if(!session||session.key!==key){
+      items.forEach(i=>{i.parts=[];i.sent=0;i.done=false;});
+      draw();progress();
+      session={...await post('start',{...details,files:items.map(i=>({name:i.file.name,size:i.file.size}))}),key};
+    }else draw();
+    await sendAll();
+    const r=await post('finish',{id:session.id,token:session.token});
+    finished=true;
+    $('doneText').textContent='We received '+(items.length===1?'1 file':items.length+' files')+' ('+size(total())+'). We’ll reply to '+details.email.trim()+'.';
+    $('ref').textContent='Reference: '+r.ref;
+    form.hidden=true;$('done').hidden=false;$('done').focus();$('done').scrollIntoView({block:'center'});
+  }catch(e){
+    console.error(e);
+    if(e.fatal)session=null; // start afresh next time
+    fail(e.fatal?(REASONS[e.code]||'Sorry, something went wrong. Please try again.')+(e.code==='email'||e.code==='name'||e.code==='type'?'':FALLBACK)
+      :'The connection dropped. Press “Try again” to carry on from where it stopped.'+FALLBACK);
+  }finally{
+    busy=false;send.disabled=false;$('pick').disabled=false;
+    if(lock)lock.release().catch(()=>{});
+    for(const el of form.querySelectorAll('label input,textarea'))el.readOnly=false;
+    if(!finished){send.textContent=session?'Try again':'Send drawings';status.textContent='We only use your details to contact you about this enquiry.';draw();}
+  }
+});
+})();
+</script>
+</body>
+</html>
